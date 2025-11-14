@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Things to do in Shibuya in 15–60 minutes | Gappy</title>
+    <meta name="description" content="Got 15–60 minutes to spare in Shibuya? Find nearby things to do right now—no planning, no booking, just walk and enjoy.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-green: #00C896;
+            --primary-green-hover: #00B386;
+            --light-green: #E6F9F4;
+            --very-light-green: #F0F9F4;
+            --dark-text: #1A1A1A;
+            --gray-text: #6B7280;
+            --light-gray: #E5E7EB;
+            --bg-light: #F9FAFB;
+            --white: #FFFFFF;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+            color: var(--dark-text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Typography */
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+
+        h2 {
+            font-size: 24px;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 16px;
+        }
+
+        h3 {
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 1.4;
+            margin-bottom: 8px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--gray-text);
+        }
+
+        .small-text {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            font-size: 16px;
+            font-weight: 600;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 8px;
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s ease;
+            min-height: 44px;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-green);
+            color: var(--white);
+            box-shadow: 0 2px 8px rgba(0, 200, 150, 0.2);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-green-hover);
+            box-shadow: 0 4px 12px rgba(0, 200, 150, 0.3);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background-color: var(--white);
+            color: var(--primary-green);
+            border: 2px solid var(--primary-green);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--light-green);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--very-light-green) 0%, var(--white) 100%);
+            padding: 48px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            text-align: center;
+            padding: 24px 0;
+        }
+
+        .hero h1 {
+            color: var(--dark-text);
+            margin-bottom: 16px;
+        }
+
+        .hero-subheadline {
+            font-size: 18px;
+            color: var(--gray-text);
+            margin-bottom: 32px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-cta {
+            margin-bottom: 24px;
+        }
+
+        .hero-bullets {
+            list-style: none;
+            margin-top: 32px;
+            text-align: left;
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-bullets li {
+            padding: 8px 0;
+            color: var(--gray-text);
+            font-size: 15px;
+        }
+
+        .hero-bullets li::before {
+            content: "✓ ";
+            color: var(--primary-green);
+            font-weight: 700;
+            margin-right: 8px;
+        }
+
+        .time-chips {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 16px;
+            flex-wrap: wrap;
+        }
+
+        .time-chip {
+            padding: 8px 20px;
+            background-color: var(--white);
+            border: 2px solid var(--light-gray);
+            border-radius: 24px;
+            font-size: 14px;
+            color: var(--gray-text);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            min-height: 44px;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .time-chip:hover {
+            border-color: var(--primary-green);
+            color: var(--primary-green);
+            background-color: var(--light-green);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 48px 0;
+        }
+
+        section:nth-child(even) {
+            background-color: var(--bg-light);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+
+        /* How it Works */
+        .steps {
+            display: grid;
+            gap: 32px;
+            margin-top: 32px;
+        }
+
+        .step {
+            text-align: center;
+            padding: 24px;
+        }
+
+        .step-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 48px;
+            height: 48px;
+            background-color: var(--primary-green);
+            color: var(--white);
+            border-radius: 50%;
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .step h3 {
+            margin-bottom: 12px;
+        }
+
+        .step p {
+            margin-bottom: 8px;
+        }
+
+        .step-benefit {
+            color: var(--primary-green);
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .microcopy {
+            text-align: center;
+            margin-top: 24px;
+            color: var(--gray-text);
+            font-size: 14px;
+        }
+
+        /* Filters */
+        .filters {
+            margin-top: 24px;
+        }
+
+        .filter-description {
+            text-align: center;
+            margin-bottom: 24px;
+            color: var(--gray-text);
+        }
+
+        .filter-group {
+            margin-bottom: 16px;
+        }
+
+        .filter-group h3 {
+            font-size: 16px;
+            margin-bottom: 12px;
+            color: var(--dark-text);
+            text-align: center;
+        }
+
+        .filter-chips {
+            display: flex;
+            gap: 12px;
+            overflow-x: auto;
+            padding-bottom: 8px;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+        }
+
+        .filter-chips::-webkit-scrollbar {
+            display: none;
+        }
+
+        .filter-chip {
+            padding: 10px 20px;
+            background-color: var(--light-gray);
+            border-radius: 24px;
+            font-size: 14px;
+            color: var(--gray-text);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+            border: 2px solid transparent;
+            min-height: 44px;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .filter-chip:hover,
+        .filter-chip.active {
+            background-color: var(--primary-green);
+            color: var(--white);
+        }
+
+        /* Experience Cards */
+        .cards-grid {
+            display: grid;
+            gap: 24px;
+            margin-top: 32px;
+        }
+
+        .card {
+            background-color: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+            transform: translateY(-4px);
+        }
+
+        .card-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background-color: var(--light-gray);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gray-text);
+            font-size: 14px;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 12px;
+        }
+
+        .card-title {
+            flex: 1;
+        }
+
+        .duration-badge {
+            background-color: var(--primary-green);
+            color: var(--white);
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+            white-space: nowrap;
+            margin-left: 12px;
+        }
+
+        .card-description {
+            font-size: 14px;
+            color: var(--gray-text);
+            margin-bottom: 12px;
+        }
+
+        .card-meta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+            font-size: 14px;
+            color: var(--gray-text);
+        }
+
+        .card-tags {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            background-color: var(--bg-light);
+            color: var(--gray-text);
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 12px;
+        }
+
+        /* Why Section */
+        .why-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .why-bullets {
+            list-style: none;
+            margin-bottom: 24px;
+        }
+
+        .why-bullets li {
+            margin-bottom: 20px;
+        }
+
+        .why-bullets strong {
+            color: var(--dark-text);
+            display: block;
+            margin-bottom: 4px;
+            font-size: 18px;
+        }
+
+        .why-bullets p {
+            margin: 0;
+            padding-left: 24px;
+        }
+
+        .why-bullets li::before {
+            content: "•";
+            color: var(--primary-green);
+            font-size: 24px;
+            font-weight: 700;
+            display: inline-block;
+            width: 24px;
+            margin-left: -24px;
+        }
+
+        .why-paragraph {
+            background-color: var(--light-green);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-green);
+        }
+
+        /* Social Proof */
+        .quotes-grid {
+            display: grid;
+            gap: 24px;
+            margin-top: 32px;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .quote-card {
+            background-color: var(--white);
+            padding: 24px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+        }
+
+        .quote-text {
+            font-size: 16px;
+            color: var(--dark-text);
+            margin-bottom: 12px;
+            font-style: italic;
+            line-height: 1.6;
+        }
+
+        .quote-text::before {
+            content: '"';
+            color: var(--primary-green);
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        .quote-text::after {
+            content: '"';
+            color: var(--primary-green);
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        .quote-author {
+            font-size: 14px;
+            color: var(--gray-text);
+            font-weight: 600;
+        }
+
+        .rating-snippet {
+            text-align: center;
+            margin-top: 32px;
+            font-size: 16px;
+            color: var(--gray-text);
+        }
+
+        .rating-snippet::before {
+            content: "⭐⭐⭐⭐⭐";
+            display: block;
+            margin-bottom: 8px;
+            font-size: 20px;
+        }
+
+        /* FAQ */
+        .faq-list {
+            max-width: 800px;
+            margin: 32px auto 0;
+        }
+
+        .faq-item {
+            background-color: var(--white);
+            border-radius: 8px;
+            margin-bottom: 16px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
+        }
+
+        .faq-question {
+            width: 100%;
+            padding: 20px;
+            background-color: var(--white);
+            border: none;
+            text-align: left;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--dark-text);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background-color 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background-color: var(--bg-light);
+        }
+
+        .faq-question::after {
+            content: "+";
+            font-size: 24px;
+            color: var(--primary-green);
+            transition: transform 0.3s ease;
+        }
+
+        .faq-question.active::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-answer-content {
+            padding: 0 20px 20px;
+            color: var(--gray-text);
+            line-height: 1.6;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+
+        /* Final CTA */
+        .final-cta {
+            background-color: var(--very-light-green);
+            text-align: center;
+            padding: 64px 0;
+        }
+
+        .final-cta h2 {
+            color: var(--dark-text);
+            margin-bottom: 16px;
+        }
+
+        .final-cta-body {
+            max-width: 600px;
+            margin: 0 auto 32px;
+            font-size: 18px;
+        }
+
+        .final-cta .btn {
+            font-size: 18px;
+            padding: 16px 48px;
+        }
+
+        .final-cta-microcopy {
+            margin-top: 16px;
+            color: var(--gray-text);
+            font-size: 14px;
+        }
+
+        .final-cta-microcopy::before {
+            content: "✓ ";
+            color: var(--primary-green);
+            font-weight: 700;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-text);
+            color: var(--light-gray);
+            padding: 32px 0;
+            text-align: center;
+        }
+
+        footer a {
+            color: var(--light-gray);
+            text-decoration: none;
+            margin: 0 16px;
+            font-size: 14px;
+        }
+
+        footer a:hover {
+            color: var(--primary-green);
+        }
+
+        /* Sticky CTA (optional) */
+        .sticky-cta {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: var(--white);
+            box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+            padding: 12px 16px;
+            display: none;
+            align-items: center;
+            justify-content: space-between;
+            z-index: 1000;
+        }
+
+        .sticky-cta.visible {
+            display: flex;
+        }
+
+        .sticky-cta .btn {
+            padding: 10px 24px;
+            font-size: 14px;
+        }
+
+        .sticky-close {
+            background: none;
+            border: none;
+            font-size: 24px;
+            color: var(--gray-text);
+            cursor: pointer;
+            padding: 0;
+            width: 32px;
+            height: 32px;
+        }
+
+        /* Responsive Design */
+        @media (min-width: 768px) {
+            h1 {
+                font-size: 48px;
+            }
+
+            h2 {
+                font-size: 36px;
+            }
+
+            h3 {
+                font-size: 22px;
+            }
+
+            section {
+                padding: 80px 0;
+            }
+
+            .hero {
+                padding: 80px 0;
+            }
+
+            .steps {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .cards-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .quotes-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .filter-chips {
+                justify-content: center;
+                flex-wrap: wrap;
+                overflow-x: visible;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .cards-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .hero-content {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 48px;
+                align-items: center;
+                text-align: left;
+            }
+
+            .hero-text {
+                order: 1;
+            }
+
+            .hero-visual {
+                order: 2;
+            }
+
+            .hero-subheadline,
+            .hero-bullets {
+                margin-left: 0;
+            }
+
+            .hero-cta {
+                text-align: left;
+            }
+
+            .time-chips {
+                justify-content: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Things to do in Shibuya in 15–60 minutes</h1>
+                    <p class="hero-subheadline">You're here. You've got time. Discover nearby experiences you can start right now—cafés, views, photo spots, hidden gems—all within walking distance from Shibuya Station.</p>
+
+                    <div class="hero-cta">
+                        <a href="#experiences" class="btn btn-primary">Show me what's nearby</a>
+                    </div>
+
+                    <div class="time-chips">
+                        <span style="color: var(--gray-text); font-size: 14px; margin-right: 8px;">Browse by time:</span>
+                        <a href="#filters" class="time-chip">15 min</a>
+                        <a href="#filters" class="time-chip">30 min</a>
+                        <a href="#filters" class="time-chip">60 min</a>
+                    </div>
+
+                    <ul class="hero-bullets">
+                        <li>No booking or app download needed</li>
+                        <li>All spots 5–10 min walk from Shibuya Station</li>
+                        <li>Perfect for filling time between plans</li>
+                    </ul>
+                </div>
+
+                <div class="hero-visual">
+                    <div style="background: linear-gradient(135deg, var(--light-green) 0%, var(--primary-green) 100%); border-radius: 16px; padding: 48px; text-align: center; color: var(--white);">
+                        <div style="font-size: 64px; margin-bottom: 16px;">📍</div>
+                        <div style="font-size: 20px; font-weight: 600;">Shibuya Station</div>
+                        <div style="font-size: 14px; margin-top: 8px; opacity: 0.9;">Explore nearby in minutes</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it Works -->
+    <section id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How it works—in 3 steps</h2>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Tell us your time</h3>
+                    <p>Select 15, 30, or 60 minutes. We'll show you only what fits your schedule.</p>
+                    <p class="step-benefit">→ No wasted suggestions—every idea matches your time.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>See nearby options</h3>
+                    <p>Browse spots within 5–10 min walk from where you are in Shibuya.</p>
+                    <p class="step-benefit">→ No long commutes. Start immediately.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Pick, save, and go</h3>
+                    <p>Tap an experience to see details, save it for later, or head there now.</p>
+                    <p class="step-benefit">→ Zero friction. Just walk and enjoy.</p>
+                </div>
+            </div>
+
+            <p class="microcopy">💚 No app download. No sign-up. Always free.</p>
+        </div>
+    </section>
+
+    <!-- Quick Filters -->
+    <section id="filters">
+        <div class="container">
+            <h2 class="section-title">Filter by time & mood</h2>
+            <p class="filter-description">Tap a chip below to narrow down ideas. Mix time + mood for the perfect match.</p>
+
+            <div class="filters">
+                <div class="filter-group">
+                    <h3>⏱️ Time available</h3>
+                    <div class="filter-chips">
+                        <button class="filter-chip">15 min</button>
+                        <button class="filter-chip">30 min</button>
+                        <button class="filter-chip">60 min</button>
+                        <button class="filter-chip">90+ min</button>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h3>🎭 Mood & vibe</h3>
+                    <div class="filter-chips">
+                        <button class="filter-chip">☕ Chill & Relax</button>
+                        <button class="filter-chip">📸 Photo Spots</button>
+                        <button class="filter-chip">🍜 Food & Drink</button>
+                        <button class="filter-chip">🌆 Views</button>
+                        <button class="filter-chip">⛩️ Culture</button>
+                        <button class="filter-chip">🛍️ Shopping</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Experiences -->
+    <section id="experiences">
+        <div class="container">
+            <h2 class="section-title">Top picks near Shibuya Station</h2>
+            <p style="text-align: center; color: var(--gray-text); margin-bottom: 32px;">Start exploring—all of these are less than 10 minutes away on foot.</p>
+
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <div class="card">
+                    <div class="card-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        🌆 Rooftop view
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3 class="card-title">Shibuya Sky – Quick rooftop visit</h3>
+                            <span class="duration-badge">~45 min</span>
+                        </div>
+                        <p class="card-description">Catch the sunset or night view from 230m up. Go up, snap photos, come back down.</p>
+                        <div class="card-meta">
+                            <span>🚶 3 min walk</span>
+                        </div>
+                        <div class="card-tags">
+                            <span class="tag">View</span>
+                            <span class="tag">Photo</span>
+                            <span class="tag">Evening</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary" style="width: 100%;">See details</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card">
+                    <div class="card-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        ☕ Specialty coffee
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3 class="card-title">Specialty coffee at Fuglen Tokyo</h3>
+                            <span class="duration-badge">~20 min</span>
+                        </div>
+                        <p class="card-description">Sip on Norwegian-style coffee in a retro café. Perfect for a quiet 20-minute break.</p>
+                        <div class="card-meta">
+                            <span>🚶 7 min walk</span>
+                        </div>
+                        <div class="card-tags">
+                            <span class="tag">Chill</span>
+                            <span class="tag">Coffee</span>
+                            <span class="tag">Quiet</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary" style="width: 100%;">See details</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card">
+                    <div class="card-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        ⛩️ Hidden shrine
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3 class="card-title">Konno Hachimangu Shrine</h3>
+                            <span class="duration-badge">~15 min</span>
+                        </div>
+                        <p class="card-description">A hidden oasis tucked behind the chaos. Take a breather, snap a photo, reset.</p>
+                        <div class="card-meta">
+                            <span>🚶 5 min walk</span>
+                        </div>
+                        <div class="card-tags">
+                            <span class="tag">Culture</span>
+                            <span class="tag">Quiet</span>
+                            <span class="tag">Photo</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary" style="width: 100%;">See details</a>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card">
+                    <div class="card-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        🍜 Quick ramen
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3 class="card-title">Quick ramen at Ichiran Shibuya</h3>
+                            <span class="duration-badge">~30 min</span>
+                        </div>
+                        <p class="card-description">Solo booths, rich tonkotsu broth, in and out in 30 minutes. Tourist-friendly ordering.</p>
+                        <div class="card-meta">
+                            <span>🚶 4 min walk</span>
+                        </div>
+                        <div class="card-tags">
+                            <span class="tag">Food</span>
+                            <span class="tag">Solo-friendly</span>
+                            <span class="tag">Quick</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary" style="width: 100%;">See details</a>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="card">
+                    <div class="card-image" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                        📸 Iconic spot
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3 class="card-title">Shibuya Crossing photo mission</h3>
+                            <span class="duration-badge">~10 min</span>
+                        </div>
+                        <p class="card-description">Stand at the scramble, take the iconic shot, feel the energy. Classic Tokyo moment.</p>
+                        <div class="card-meta">
+                            <span>🚶 1 min walk</span>
+                        </div>
+                        <div class="card-tags">
+                            <span class="tag">Photo</span>
+                            <span class="tag">Iconic</span>
+                            <span class="tag">Free</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary" style="width: 100%;">See details</a>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="card">
+                    <div class="card-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                        🎵 Music browsing
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3 class="card-title">Browse vinyl at Tower Records</h3>
+                            <span class="duration-badge">~40 min</span>
+                        </div>
+                        <p class="card-description">Wander 9 floors of music, discover J-pop gems, kill time like a local.</p>
+                        <div class="card-meta">
+                            <span>🚶 2 min walk</span>
+                        </div>
+                        <div class="card-tags">
+                            <span class="tag">Shopping</span>
+                            <span class="tag">Music</span>
+                            <span class="tag">Chill</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary" style="width: 100%;">See details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Section -->
+    <section id="why">
+        <div class="container">
+            <h2 class="section-title">Why Shibuya + Gappy = perfect combo</h2>
+
+            <div class="why-content">
+                <ul class="why-bullets">
+                    <li>
+                        <strong>No booking stress</strong>
+                        <p>Most spots are walk-in. Shrines, crossings, cafés—just show up.</p>
+                    </li>
+                    <li>
+                        <strong>Everything is close</strong>
+                        <p>Shibuya is compact. 5–10 minute walks get you everywhere on this list.</p>
+                    </li>
+                    <li>
+                        <strong>Designed for killing time</strong>
+                        <p>Waiting for check-in? Train in 45 minutes? We've got you covered with quick, worthwhile experiences.</p>
+                    </li>
+                    <li>
+                        <strong>Works day or night</strong>
+                        <p>Early morning shrine visit? Late-night ramen? Filter by time of day to see what's open now.</p>
+                    </li>
+                    <li>
+                        <strong>Low commitment, high reward</strong>
+                        <p>15 minutes at a shrine can reset your whole day. 30 minutes at a rooftop view = unforgettable memory.</p>
+                    </li>
+                </ul>
+
+                <div class="why-paragraph">
+                    <p>Shibuya isn't just the Crossing. It's layers of cafés, shrines, views, food, and hidden corners—all packed into a walkable grid. Gappy helps you unlock them without the research rabbit hole. You've got the time. We've got the map.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section id="social-proof">
+        <div class="container">
+            <h2 class="section-title">Loved by travelers exploring Tokyo</h2>
+
+            <div class="quotes-grid">
+                <div class="quote-card">
+                    <p class="quote-text">Perfect for my 40-minute gap between lunch and meeting my friend. Found a cute shrine I never knew existed!</p>
+                    <p class="quote-author">— Sarah, USA</p>
+                </div>
+
+                <div class="quote-card">
+                    <p class="quote-text">I had 20 minutes before my bus. Used this to grab amazing coffee nearby instead of sitting in the station. Game changer.</p>
+                    <p class="quote-author">— Luca, Italy</p>
+                </div>
+
+                <div class="quote-card">
+                    <p class="quote-text">We were killing time before hotel check-in. Found 3 cool spots within walking distance. Saved our morning!</p>
+                    <p class="quote-author">— Mei & Jun, Singapore</p>
+                </div>
+
+                <div class="quote-card">
+                    <p class="quote-text">No app download, just open and go. Exactly what tourists need when you're tired of planning.</p>
+                    <p class="quote-author">— Tom, Australia</p>
+                </div>
+            </div>
+
+            <div class="rating-snippet">
+                Used by travelers from 40+ countries
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <div class="container">
+            <h2 class="section-title">Your questions, answered</h2>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Do I need to book anything in advance?
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Nope. Most spots on Gappy Shibuya are walk-in—shrines, parks, cafés, photo spots. A few experiences like Shibuya Sky might have tickets, but we'll tell you upfront.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Is this free to use?
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            100% free. No sign-up, no credit card, no app download. Just browse and go.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What if I only have 15 minutes?
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Perfect. Filter by "15 min" and we'll show you quick wins—Shibuya Crossing photos, a shrine visit, grab-and-go snacks.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Can I use this at night or early morning?
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Yes. Many spots work 24/7 (like Shibuya Crossing), and we note opening hours for cafés, shops, and attractions. Filter by time of day once we add that feature.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Will this work if I don't speak Japanese?
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Absolutely. All our suggestions are tourist-friendly. We include tips for ordering, navigating, and getting in.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Can I save spots for later?
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Yes. Tap the bookmark icon on any experience card. Come back anytime to see your saved list. (No login required—saved in your browser.)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>Your next 15–60 minutes start here</h2>
+            <p class="final-cta-body">You've got time. Shibuya's got the spots. Gappy connects the dots. Browse nearby experiences, save your favorites, and make the most of every free moment in Tokyo.</p>
+
+            <a href="#experiences" class="btn btn-primary">Explore Shibuya now</a>
+
+            <p class="final-cta-microcopy">No app • No login • Always free</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p style="margin-bottom: 16px;">Made by Gappy</p>
+            <div>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky CTA (optional, shown on scroll) -->
+    <div class="sticky-cta" id="stickyCta">
+        <a href="#experiences" class="btn btn-primary">Show nearby spots</a>
+        <button class="sticky-close" onclick="document.getElementById('stickyCta').style.display='none'">×</button>
+    </div>
+
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const faqItem = button.parentElement;
+                const isActive = faqItem.classList.contains('active');
+
+                // Close all items
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    item.classList.remove('active');
+                });
+
+                // Open clicked item if it wasn't active
+                if (!isActive) {
+                    faqItem.classList.add('active');
+                }
+            });
+        });
+
+        // Filter chips toggle
+        document.querySelectorAll('.filter-chip').forEach(chip => {
+            chip.addEventListener('click', () => {
+                chip.classList.toggle('active');
+            });
+        });
+
+        // Sticky CTA on scroll
+        let lastScroll = 0;
+        const stickyCta = document.getElementById('stickyCta');
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+
+            if (currentScroll > 800 && currentScroll > lastScroll) {
+                stickyCta.classList.add('visible');
+            } else if (currentScroll < lastScroll) {
+                stickyCta.classList.remove('visible');
+            }
+
+            lastScroll = currentScroll;
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
